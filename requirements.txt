@@ -1,0 +1,7 @@
+requests
+SpeechRecognition
+pyttsx3
+PyAudio
+pywin32
+comtypes
+pypiwin32

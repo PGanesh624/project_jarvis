@@ -1,0 +1,9 @@
+venv/
+venv_old/
+venv_314_failed/
+__pycache__/
+*.pyc
+.env
+.cache/
+memory.json
+.git-empty-template/
